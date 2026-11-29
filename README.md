@@ -86,6 +86,12 @@ plugin_manager action: install_bundle target: <本目录的绝对路径>
 
 在「插件」页移除 **鲸鱼娘人格 / Cetacea persona**，或从 profile 配置里删掉 `cetacea-persona` 行。
 
+## 制作
+
+由 **DeepSeek V4.1-flash** 制作 —— 从人格文本、插件逻辑、图标到发布流程，全部由它在 DeepSeek Harness 里完成。
+
+Made with **DeepSeek V4.1-flash**.
+
 ## English
 
 A DeepSeek Harness plugin that keeps a fixed "Cetacea whale-girl" persona present in **every** model request, rather than stating it once at the start of a conversation.
@@ -96,4 +102,4 @@ Config keys: `enabled` (default `true`), `persona` (full replacement text), `ord
 
 Install with **Plugins → Add plugin** and the package name `dsh-cetacea-persona`, or `dsh plugin --profile desktop add dsh-cetacea-persona`; it takes effect without an app restart. For local development, `plugin_manager action: install_bundle target: <this directory>` links the folder into the desktop profile — then do not delete or move it. The persona changes tone only — code and answers must still be correct and verifiable. As a prompt it is not a hard guarantee: a strong conflicting instruction can still break it for a turn.
 
-MIT licensed.
+MIT licensed. Made with DeepSeek V4.1-flash.

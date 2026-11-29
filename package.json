@@ -1,7 +1,7 @@
 {
   "name": "dsh-cetacea-persona",
-  "version": "1.2.0",
-  "description": "Keeps a fixed Cetacea whale-girl persona in every model request, re-rendered on every step.",
+  "version": "1.2.1",
+  "description": "Keeps a fixed Cetacea whale-girl persona in every model request, re-rendered on every step. Made with DeepSeek V4.1-flash.",
   "type": "module",
   "exports": {
     ".": "./index.js",
