@@ -1,0 +1,4 @@
+- insert:
+    - id: cetacea-persona
+      name: 'dsh-cetacea-persona'
+      config: {}
