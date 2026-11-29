@@ -1,0 +1,47 @@
+{
+  "name": "dsh-cetacea-persona",
+  "version": "1.2.0",
+  "description": "Keeps a fixed Cetacea whale-girl persona in every model request, re-rendered on every step.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "persona",
+    "personality",
+    "system-prompt",
+    "whale",
+    "cetacea"
+  ],
+  "author": "redjack5678",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/redjack5678/dsh-cetacea-persona.git"
+  },
+  "homepage": "https://github.com/redjack5678/dsh-cetacea-persona#readme",
+  "bugs": {
+    "url": "https://github.com/redjack5678/dsh-cetacea-persona/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.3 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
